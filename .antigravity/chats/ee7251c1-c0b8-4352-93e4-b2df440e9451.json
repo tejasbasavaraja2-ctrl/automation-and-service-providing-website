@@ -4,5 +4,18 @@
   "createdAt": "2026-12-07T12:24:00.087Z",
   "filename": "ee7251c1-c0b8-4352-93e4-b2df440e9451.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "42e49742-dc1b-4eb1-ab4e-0c82a44fa14a",
+      "role": "user",
+      "content": "4/0Abco6Uk2Eu4MEtz50e8c5XdWq0-QnDeckyrv-Peo08yXIHuV4m8CnDR4YL8_BDTobymxiw",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-07T12:25:59.644Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
