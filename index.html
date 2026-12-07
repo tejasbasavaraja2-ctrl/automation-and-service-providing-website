@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vespera Hospitality OS — Hotel Automation &amp; Managed Guest Services</title>
+  <meta
+    name="description"
+    content="Vespera unifies intelligent room automation, PMS orchestration, and 24/7 managed hospitality services for boutique hotels, resorts, and luxury collections."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Announcement Strip -->
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <span class="top-strip__badge">Zero-Downtime PMS Sync</span>
+      <p class="top-strip__text">
+        Native integrations for Oracle Opera, Mews, Cloudbeds &amp; Salto — live across 180+ properties.
+      </p>
+      <a href="#audit" class="top-strip__link">Request 14-Day Rollout Plan &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Primary Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Vespera Hospitality OS Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="1.5" />
+            <path d="M9.5 11L16 21.5L22.5 11" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="16" cy="9" r="1.5" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>VESPERA</strong>
+          <small>Hospitality OS</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#pillars">Platform</a>
+        <a href="#simulator">Live Simulator</a>
+        <a href="#services">Services</a>
+        <a href="#calculator">ROI Calculator</a>
+        <a href="#rollout">Deployment</a>
+        <a href="#cases">Properties</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#simulator" class="btn btn--ghost btn--sm">Live Console</a>
+        <button type="button" class="btn btn--primary btn--sm" data-open-audit>Book Property Audit</button>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a href="#pillars">Platform Pillars</a>
+      <a href="#simulator">Live Operations Simulator</a>
+      <a href="#services">Automation &amp; Services</a>
+      <a href="#calculator">ROI Calculator</a>
+      <a href="#rollout">14-Day Deployment</a>
+      <a href="#cases">Case Studies</a>
+      <button type="button" class="btn btn--primary btn--full" data-open-audit>Book Property Audit</button>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Automation + Managed Hospitality Services
+          </div>
+          <h1 class="hero__title">
+            Quietly orchestrated stays. <em>Effortless</em> hotel operations.
+          </h1>
+          <p class="hero__subtitle">
+            Vespera unifies keyless room automation, occupancy-aware energy control, and a 24/7
+            hybrid concierge &amp; service dispatch desk—so boutique hotels and resorts deliver
+            five-star responsiveness with leaner front-of-house teams.
+          </p>
+
+          <div class="hero__cta">
+            <button type="button" class="btn btn--primary btn--lg" data-open-audit>
+              Schedule a Property Audit
+            </button>
+            <a href="#simulator" class="btn btn--outline btn--lg">
+              Try Live Ops Simulator
+            </a>
+          </div>
+
+          <div class="hero__metrics">
+            <div class="metric-pill">
+              <strong>38%</strong>
+              <span>Lower guest-wait time</span>
+            </div>
+            <div class="metric-pill">
+              <strong>24%</strong>
+              <span>HVAC &amp; lighting savings</span>
+            </div>
+            <div class="metric-pill">
+              <strong>14 Days</strong>
+              <span>Zero-downtime rollout</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Live Property Telemetry Panel -->
+        <div class="hero__visual">
+          <div class="hero-card">
+            <div class="hero-card__media">
+              <img
+                src="assets/hero-hotel.png"
+                alt="Sunlit luxury boutique hotel lobby with travertine stone, warm oak, and integrated smart room control"
+                class="hero-card__img"
+              />
+              <div class="hero-card__overlay">
+                <span class="status-chip status-chip--live">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  Live Property Telemetry
+                </span>
+                <span class="mono-tag" id="heroClock">12:27 UTC &middot; SYNCED</span>
+              </div>
+            </div>
+
+            <div class="hero-console">
+              <div class="hero-console__header">
+                <span class="hero-console__label">Select Property Profile:</span>
+                <div class="segmented" role="tablist" aria-label="Property Profile">
+                  <button
+                    type="button"
+                    class="segmented__btn is-active"
+                    role="tab"
+                    aria-selected="true"
+                    data-profile="boutique"
+                  >
+                    Boutique (42)
+                  </button>
+                  <button
+                    type="button"
+                    class="segmented__btn"
+                    role="tab"
+                    aria-selected="false"
+                    data-profile="resort"
+                  >
+                    Resort (280)
+                  </button>
+                  <button
+                    type="button"
+                    class="segmented__btn"
+                    role="tab"
+                    aria-selected="false"
+                    data-profile="luxury"
+                  >
+                    Collection (650)
+                  </button>
+                </div>
+              </div>
+
+              <div class="telemetry-grid">
+                <div class="telemetry-cell">
+                  <span class="telemetry-cell__label">Mobile Key Check-Ins</span>
+                  <strong class="telemetry-cell__value" id="kpiCheckin">91%</strong>
+                  <small class="telemetry-cell__sub" id="kpiCheckinSub">Avg arrival 48 sec</small>
+                </div>
+                <div class="telemetry-cell">
+                  <span class="telemetry-cell__label">Energy Setback Saved</span>
+                  <strong class="telemetry-cell__value" id="kpiEnergy">$3,420/mo</strong>
+                  <small class="telemetry-cell__sub" id="kpiEnergySub">19 unoccupied eco-rooms</small>
+                </div>
+                <div class="telemetry-cell">
+                  <span class="telemetry-cell__label">Housekeeping Turn</span>
+                  <strong class="telemetry-cell__value" id="kpiTurnover">22 min</strong>
+                  <small class="telemetry-cell__sub" id="kpiTurnoverSub">Auto-routed by checkout</small>
+                </div>
+                <div class="telemetry-cell">
+                  <span class="telemetry-cell__label">Concierge SLA</span>
+                  <strong class="telemetry-cell__value" id="kpiSla">98.7%</strong>
+                  <small class="telemetry-cell__sub" id="kpiSlaSub">&lt; 90 sec first response</small>
+                </div>
+              </div>
+
+              <div class="room-strip" aria-label="Sample automated room states">
+                <span class="room-pill is-occupied"><i aria-hidden="true"></i> 204 &middot; Comfort 21&deg;C</span>
+                <span class="room-pill is-eco"><i aria-hidden="true"></i> 209 &middot; Eco Standby</span>
+                <span class="room-pill is-turn"><i aria-hidden="true"></i> 312 &middot; Housekeeping</span>
+                <span class="room-pill is-vip"><i aria-hidden="true"></i> 401 &middot; VIP Pre-Cool</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & PMS Ecosystem Bar -->
+    <section class="ecosystem-bar" aria-label="Supported Hospitality Platforms">
+      <div class="container ecosystem-bar__inner">
+        <span class="ecosystem-bar__title">Plug-and-play orchestration with your existing hospitality stack</span>
+        <ul class="ecosystem-logos">
+          <li>Oracle Opera Cloud</li>
+          <li>Mews PMS</li>
+          <li>Cloudbeds</li>
+          <li>Salto &amp; Assa Abloy</li>
+          <li>Toast POS</li>
+          <li>Stripe Hospitality</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Two Pillars: Automation + Managed Services -->
+    <section class="section" id="pillars">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Dual-Engine Architecture</span>
+            <h2 class="section-title">Software automation meets white-glove service delivery.</h2>
+          </div>
+          <p class="section-desc">
+            Most vendors give hotels another dashboard to staff. Vespera pairs deep property
+            automation with an optional 24/7 managed hospitality team—executing requests,
+            dispatching vendors, and resolving guest needs end-to-end.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-card__top">
+              <span class="pillar-badge">Pillar 01 &middot; Property &amp; Room Automation</span>
+              <h3>Autonomous Guest Journey &amp; Smart Rooms</h3>
+              <p>
+                Connect your PMS, smart locks, HVAC thermostats, and lighting scenes into a single
+                deterministic rule engine that adapts every room to real-time guest status.
+              </p>
+            </div>
+            <ul class="check-list">
+              <li>
+                <strong>Zero-Queue Mobile Check-In &amp; Key Issuance</strong>
+                <span>ID verification, deposit pre-auth, and encrypted BLE/NFC room keys delivered via SMS or WhatsApp.</span>
+              </li>
+              <li>
+                <strong>Occupancy-Driven Climate &amp; Scene Control</strong>
+                <span>Pre-cools suites 30 minutes before arrival and shifts unoccupied rooms to deep energy setback.</span>
+              </li>
+              <li>
+                <strong>Automated Upsell &amp; Folio Orchestration</strong>
+                <span>Contextual late-checkout, spa, and room-upgrade offers timed to occupancy and guest profile.</span>
+              </li>
+            </ul>
+            <div class="pillar-card__footer">
+              <span class="mono-tag">API Latency &lt; 180ms</span>
+              <a href="#services" class="text-link">Explore 6 Automation Modules &rarr;</a>
+            </div>
+          </article>
+
+          <article class="pillar-card pillar-card--accent">
+            <div class="pillar-card__top">
+              <span class="pillar-badge">Pillar 02 &middot; Managed Hospitality Services</span>
+              <h3>24/7 Hybrid Concierge, Housekeeping &amp; Vendor Ops</h3>
+              <p>
+                Offload overnight guest messaging, housekeeping prioritization, maintenance triage,
+                and third-party transport or linen coordination to Vespera’s hospitality specialists.
+              </p>
+            </div>
+            <div class="pillar-card__media">
+              <img
+                src="assets/smart-suite.png"
+                alt="Minimalist luxury hotel bedside console displaying warm lighting and automated guest service controls"
+              />
+            </div>
+            <ul class="check-list">
+              <li>
+                <strong>Multilingual 24/7 Guest Concierge Desk</strong>
+                <span>AI-assisted instant triage backed by trained human concierges in 18 languages within 60 seconds.</span>
+              </li>
+              <li>
+                <strong>Dynamic Housekeeping &amp; Turn-Down Routing</strong>
+                <span>Automatically resequences attendant routes as early checkouts and VIP arrivals update in PMS.</span>
+              </li>
+              <li>
+                <strong>Managed Engineering, Linen &amp; Transfer Vendors</strong>
+                <span>One SLA-backed service desk dispatching vetted local technicians, airport chauffeurs, and laundry partners.</span>
+              </li>
+            </ul>
+            <div class="pillar-card__footer">
+              <span class="mono-tag">98.7% SLA Adherence</span>
+              <a href="#simulator" class="text-link">Watch Dispatch in Action &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Operations Simulator & Guest Request Dispatcher -->
+    <section class="section section--tinted" id="simulator">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Interactive Operations Console</span>
+            <h2 class="section-title">Simulate how Vespera orchestrates a real hotel shift.</h2>
+          </div>
+          <p class="section-desc">
+            Trigger an automated hotel workflow below or submit a live guest request to see how
+            Vespera coordinates PMS updates, IoT room hardware, and human service dispatch.
+          </p>
+        </div>
+
+        <div class="sim-layout">
+          <!-- Left: Automated Workflow Simulator -->
+          <div class="sim-panel">
+            <div class="sim-panel__head">
+              <div>
+                <span class="mono-tag">WORKFLOW ENGINE v4.2</span>
+                <h3>End-to-End Automation Scenarios</h3>
+              </div>
+              <button type="button" class="btn btn--primary btn--sm" id="runScenarioBtn">
+                Simulate Workflow
+              </button>
+            </div>
+
+            <div class="scenario-tabs" role="tablist" aria-label="Hotel Workflow Scenarios">
+              <button type="button" class="scenario-tab is-active" data-scenario="vip" role="tab" aria-selected="true">
+                <strong>VIP Early Arrival</strong>
+                <span>Suite 401 &middot; 11:15 AM</span>
+              </button>
+              <button type="button" class="scenario-tab" data-scenario="roomservice" role="tab" aria-selected="false">
+                <strong>Midnight Concierge</strong>
+                <span>Room 218 &middot; 00:40 AM</span>
+              </button>
+              <button type="button" class="scenario-tab" data-scenario="turnover" role="tab" aria-selected="false">
+                <strong>Checkout Rush</strong>
+                <span>14 Rooms &middot; 10:30 AM</span>
+              </button>
+              <button type="button" class="scenario-tab" data-scenario="maintenance" role="tab" aria-selected="false">
+                <strong>IoT Leak &amp; HVAC Alert</strong>
+                <span>Room 306 &middot; 03:12 PM</span>
+              </button>
+            </div>
+
+            <div class="scenario-brief" id="scenarioBrief">
+              <p>
+                <strong>Trigger:</strong> Flight tracking detects VIP guest landing 90 minutes early.
+                Vespera verifies mobile ID, shifts Suite 401 from Eco to Comfort, issues mobile key,
+                and dispatches welcome amenity.
+              </p>
+              <div class="scenario-impact" id="scenarioImpact">
+                <span><strong>0</strong> front-desk queues</span>
+                <span><strong>21&deg;C</strong> arrival comfort</span>
+                <span><strong>14 min</strong> prep saved</span>
+              </div>
+            </div>
+
+            <ol class="timeline" id="scenarioTimeline" aria-live="polite">
+              <!-- Populated by app.js -->
+            </ol>
+          </div>
+
+          <!-- Right: Live Guest Request Auto-Dispatcher -->
+          <div class="dispatch-panel">
+            <div class="dispatch-panel__head">
+              <div>
+                <span class="mono-tag">HYBRID CONCIERGE DESK</span>
+                <h3>Test Live Guest Request Routing</h3>
+              </div>
+              <span class="status-chip status-chip--sage">Desk Online</span>
+            </div>
+
+            <form class="dispatch-form" id="dispatchForm">
+              <div class="dispatch-form__row">
+                <label class="field">
+                  <span>Suite / Room</span>
+                  <select id="requestRoom" name="room">
+                    <option value="Suite 401 (VIP)">Suite 401 (VIP)</option>
+                    <option value="Room 214 (Standard King)">Room 214 (Standard King)</option>
+                    <option value="Penthouse 802">Penthouse 802</option>
+                    <option value="Garden Villa 105">Garden Villa 105</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Guest Channel</span>
+                  <select id="requestChannel" name="channel">
+                    <option value="WhatsApp">WhatsApp</option>
+                    <option value="In-Room Tablet">In-Room Tablet</option>
+                    <option value="SMS">SMS</option>
+                    <option value="Voice AI">Voice AI</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="field">
+                <span>Guest Message</span>
+                <div class="dispatch-input-wrap">
+                  <input
+                    type="text"
+                    id="requestMessage"
+                    name="message"
+                    value="Need two hypoallergenic pillows and a sedan to the airport at 6:30 AM."
+                    placeholder="e.g. Room feels warm, or late checkout until 2 PM..."
+                    required
+                  />
+                  <button type="submit" class="btn btn--primary btn--sm">Dispatch</button>
+                </div>
+              </label>
+
+              <div class="preset-chips" aria-label="Quick guest request examples">
+                <span>Quick test:</span>
+                <button type="button" class="chip-btn" data-preset="Can we extend checkout to 2:00 PM and add breakfast to our folio?">
+                  Late checkout + folio
+                </button>
+                <button type="button" class="chip-btn" data-preset="The AC in our room isn't cooling below 24C.">
+                  AC issue
+                </button>
+                <button type="button" class="chip-btn" data-preset="Please send sparkling water, two robes, and extra towels.">
+                  Housekeeping + F&amp;B
+                </button>
+              </div>
+            </form>
+
+            <div class="dispatch-queue-head">
+              <span>Live Dispatch Queue</span>
+              <span class="mono-tag" id="queueCount">3 Active Tickets</span>
+            </div>
+            <div class="dispatch-queue" id="dispatchQueue" aria-live="polite">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Catalog & Automation Modules -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Modular Platform &amp; Service Catalog</span>
+            <h2 class="section-title">Deploy only what your property needs, expand anytime.</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter service modules">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All Modules (8)</button>
+            <button type="button" class="filter-btn" data-filter="guest" role="tab" aria-selected="false">Guest Experience</button>
+            <button type="button" class="filter-btn" data-filter="ops" role="tab" aria-selected="false">Housekeeping &amp; Ops</button>
+            <button type="button" class="filter-btn" data-filter="iot" role="tab" aria-selected="false">Energy &amp; IoT</button>
+            <button type="button" class="filter-btn" data-filter="managed" role="tab" aria-selected="false">Managed Services</button>
+          </div>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Populated cleanly in HTML & enhanced/filtered by JS -->
+          <article class="service-card" data-category="guest">
+            <div class="service-card__head">
+              <span class="service-type">Automation &middot; Guest</span>
+              <span class="mono-tag">91% Adoption</span>
+            </div>
+            <h3>Keyless Arrival &amp; Digital Check-In</h3>
+            <p>
+              Pre-arrival passport/ID scan, automated security deposit hold, and instant Apple/Google
+              Wallet or BLE mobile key delivery synced with Salto &amp; Assa Abloy locks.
+            </p>
+            <dl class="service-specs">
+              <div><dt>PMS Sync</dt><dd>Real-time two-way</dd></div>
+              <div><dt>Avg Check-In</dt><dd>45 seconds</dd></div>
+            </dl>
+          </article>
+
+          <article class="service-card" data-category="managed guest">
+            <div class="service-card__head">
+              <span class="service-type service-type--managed">Managed Service &middot; 24/7</span>
+              <span class="mono-tag">&lt; 60s SLA</span>
+            </div>
+            <h3>Hybrid Multilingual Concierge</h3>
+            <p>
+              Instant AI resolution for Wi-Fi, amenities, and dining, seamlessly escalated to
+              hospitality-trained human concierges for VIP itineraries, transfers, and special requests.
+            </p>
+            <dl class="service-specs">
+              <div><dt>Languages</dt><dd>18 native + auto</dd></div>
+              <div><dt>Coverage</dt><dd>24/7/365 desk</dd></div>
+            </dl>
+          </article>
+
+          <article class="service-card" data-category="iot">
+            <div class="service-card__head">
+              <span class="service-type">Automation &middot; IoT</span>
+              <span class="mono-tag">-24% kWh</span>
+            </div>
+            <h3>Occupancy-Aware HVAC &amp; Lighting</h3>
+            <p>
+              Links PMS check-in/out status and millimeter-wave occupancy sensors to smart
+              thermostats, motorized shades, and welcome lighting scenes without guest friction.
+            </p>
+            <dl class="service-specs">
+              <div><dt>Payback</dt><dd>4–7 months</dd></div>
+              <div><dt>Protocols</dt><dd>Zigbee, BACnet, Matter</dd></div>
+            </dl>
+          </article>
+
+          <article class="service-card" data-category="ops">
+            <div class="service-card__head">
+              <span class="service-type">Automation &middot; Ops</span>
+              <span class="mono-tag">-28% Turn Time</span>
+            </div>
+            <h3>Smart Housekeeping &amp; Inspection</h3>
+            <p>
+              Auto-prioritizes dirty rooms based on early check-ins and VIP arrivals, tracks linen
+              par levels, and logs photo-verified room inspections right on staff phones.
+            </p>
+            <dl class="service-specs">
+              <div><dt>Dispatch</dt><dd>Dynamic routing</dd></div>
+              <div><dt>Staff App</dt><dd>iOS / Android / Web</dd></div>
+            </dl>
+          </article>
+
+          <article class="service-card" data-category="guest">
+            <div class="service-card__head">
+              <span class="service-type">Automation &middot; Revenue</span>
+              <span class="mono-tag">+14% Ancillary</span>
+            </div>
+            <h3>Automated Upsell &amp; Express Folio</h3>
+            <p>
+              Dynamic offers for early arrival, room category upgrades, spa slots, and late checkout
+              with one-tap Stripe payment or automatic PMS folio posting.
+            </p>
+            <dl class="service-specs">
+              <div><dt>Conversion</dt><dd>19.4% avg offer take</dd></div>
+              <div><dt>Billing</dt><dd>PCI-DSS Level 1</dd></div>
+            </dl>
+          </article>
+
+          <article class="service-card" data-category="iot ops">
+            <div class="service-card__head">
+              <span class="service-type">Automation &middot; IoT</span>
+              <span class="mono-tag">Predictive</span>
+            </div>
+            <h3>Preventive Engineering &amp; Leak Telemetry</h3>
+            <p>
+              Continuous monitoring of chiller loops, water sub-meters, under-sink leak pucks, and
+              lock battery voltage—creating work orders before guests notice an issue.
+            </p>
+            <dl class="service-specs">
+              <div><dt>Alerts</dt><dd>Instant SLA ticket</dd></div>
+              <div><dt>Uptime</dt><dd>99.95% sensor mesh</dd></div>
+            </dl>
+          </article>
+
+          <article class="service-card" data-category="managed ops">
+            <div class="service-card__head">
+              <span class="service-type service-type--managed">Managed Service &middot; Ops</span>
+              <span class="mono-tag">SLA Backed</span>
+            </div>
+            <h3>Vendor, Linen &amp; Maintenance Dispatch</h3>
+            <p>
+              Centralized coordination for outsourced housekeeping overflow, commercial laundry
+              manifests, HVAC contractors, and vetted airport chauffeur fleets.
+            </p>
+            <dl class="service-specs">
+              <div><dt>Invoicing</dt><dd>Consolidated monthly</dd></div>
+              <div><dt>Compliance</dt><dd>Insured vendor network</dd></div>
+            </dl>
+          </article>
+
+          <article class="service-card" data-category="managed guest">
+            <div class="service-card__head">
+              <span class="service-type service-type--managed">Managed Service &middot; F&amp;B</span>
+              <span class="mono-tag">Zero Hardware</span>
+            </div>
+            <h3>Digital In-Room Dining &amp; Local Partners</h3>
+            <p>
+              QR &amp; tablet ordering synced with kitchen POS—or partnered with neighborhood culinary
+              venues for boutique properties without 24-hour kitchens.
+            </p>
+            <dl class="service-specs">
+              <div><dt>POS Sync</dt><dd>Toast, Micros, Square</dd></div>
+              <div><dt>Avg Ticket</dt><dd>$38.50 room delivery</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive ROI & Staffing Calculator -->
+    <section class="section section--dark" id="calculator">
+      <div class="container">
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <span class="eyebrow eyebrow--light">Interactive Property Economics</span>
+            <h2 class="section-title section-title--light">
+              Estimate your property’s annual automation &amp; service ROI.
+            </h2>
+            <p class="calc-lead">
+              Adjust your hotel’s key count, ADR, occupancy, and operating model to project utility
+              savings, reclaimed front-desk hours, and incremental upsell revenue.
+            </p>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="calcRooms">Total Keys / Rooms</label>
+                <strong class="mono-tag" id="calcRoomsVal">120 rooms</strong>
+              </div>
+              <input type="range" id="calcRooms" min="20" max="750" step="5" value="120" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="calcAdr">Average Daily Rate (ADR)</label>
+                <strong class="mono-tag" id="calcAdrVal">$245 / night</strong>
+              </div>
+              <input type="range" id="calcAdr" min="90" max="900" step="5" value="245" />
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-head">
+                <label for="calcOccupancy">Average Annual Occupancy</label>
+                <strong class="mono-tag" id="calcOccupancyVal">74%</strong>
+              </div>
+              <input type="range" id="calcOccupancy" min="45" max="95" step="1" value="74" />
+            </div>
+
+            <div class="tier-selector">
+              <span class="tier-selector__label">Service &amp; Automation Scope</span>
+              <div class="tier-pills" role="radiogroup" aria-label="Service scope">
+                <button type="button" class="tier-pill" data-tier="core">
+                  <strong>Automation Core</strong>
+                  <span>Mobile key, HVAC, PMS</span>
+                </button>
+                <button type="button" class="tier-pill is-active" data-tier="hybrid">
+                  <strong>Core + 24/7 Concierge</strong>
+                  <span>Most popular for hotels</span>
+                </button>
+                <button type="button" class="tier-pill" data-tier="managed">
+                  <strong>Full Managed Ops</strong>
+                  <span>Automation + vendor/ops</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="calc-summary-top">
+              <div>
+                <span class="calc-kicker">Projected Annual Property Impact</span>
+                <div class="calc-total" id="calcTotalImpact">$294,800</div>
+                <p class="calc-sub" id="calcPaybackText">
+                  Estimated 7.4x ROI &middot; Net payback in ~52 days
+                </p>
+              </div>
+              <span class="status-chip status-chip--gold" id="calcTierBadge">Core + 24/7 Concierge</span>
+            </div>
+
+            <div class="calc-breakdown">
+              <div class="calc-row">
+                <div class="calc-row__meta">
+                  <span>Smart HVAC &amp; Energy Reduction</span>
+                  <strong id="calcEnergyOut">$54,200 / yr</strong>
+                </div>
+                <div class="progress-track"><div class="progress-fill" id="barEnergy" style="width: 35%"></div></div>
+              </div>
+
+              <div class="calc-row">
+                <div class="calc-row__meta">
+                  <span>Ancillary &amp; Automated Upsell Lift</span>
+                  <strong id="calcUpsellOut">$126,400 / yr</strong>
+                </div>
+                <div class="progress-track"><div class="progress-fill" id="barUpsell" style="width: 65%"></div></div>
+              </div>
+
+              <div class="calc-row">
+                <div class="calc-row__meta">
+                  <span>Labor &amp; Overnight Staffing Efficiency</span>
+                  <strong id="calcLaborOut">$114,200 / yr</strong>
+                </div>
+                <div class="progress-track"><div class="progress-fill" id="barLabor" style="width: 58%"></div></div>
+              </div>
+            </div>
+
+            <div class="calc-ops-stats">
+              <div>
+                <span class="calc-ops-stats__label">Staff Hours Reclaimed</span>
+                <strong id="calcHoursOut">410 hrs / mo</strong>
+              </div>
+              <div>
+                <span class="calc-ops-stats__label">Faster Room Turnover</span>
+                <strong id="calcTurnOut">26% faster</strong>
+              </div>
+              <div>
+                <span class="calc-ops-stats__label">Est. Guest CSAT Lift</span>
+                <strong id="calcCsatOut">+0.42 stars</strong>
+              </div>
+            </div>
+
+            <div class="calc-actions">
+              <button type="button" class="btn btn--primary btn--full" data-open-audit>
+                Lock In This Estimate &amp; Request Custom Audit
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14-Day Rollout Timeline & Case Studies -->
+    <section class="section" id="rollout">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Zero-Downtime Implementation</span>
+            <h2 class="section-title">From signed audit to live guest orchestration in 14 days.</h2>
+          </div>
+          <p class="section-desc">
+            No rip-and-replace hardware overhauls. Our hospitality engineers connect to your
+            existing PMS and lock gateways remotely, then train staff on-site or virtually.
+          </p>
+        </div>
+
+        <div class="rollout-grid">
+          <article class="rollout-step">
+            <span class="rollout-step__day">Days 1–3</span>
+            <h3>PMS &amp; Lock Audit</h3>
+            <p>Read/write API handshake with Opera, Mews, or Cloudbeds plus lock firmware and Wi-Fi coverage verification.</p>
+          </article>
+          <article class="rollout-step">
+            <span class="rollout-step__day">Days 4–7</span>
+            <h3>IoT &amp; Scene Commissioning</h3>
+            <p>Thermostat, occupancy sensor, and mobile key provisioning tested on 3 pilot rooms with zero guest disruption.</p>
+          </article>
+          <article class="rollout-step">
+            <span class="rollout-step__day">Days 8–11</span>
+            <h3>Concierge Playbook &amp; Staff Prep</h3>
+            <p>Upload local dining guides, VIP SOPs, vendor SLAs, and run 45-minute hands-on sessions for front desk &amp; housekeeping.</p>
+          </article>
+          <article class="rollout-step">
+            <span class="rollout-step__day">Days 12–14</span>
+            <h3>Shadow Mode &amp; Go-Live</h3>
+            <p>48-hour parallel shadow monitoring followed by full automation launch and 24/7 managed concierge activation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="section section--tinted" id="cases">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Proven Across Property Tiers</span>
+            <h2 class="section-title">Built for boutique character and resort scale.</h2>
+          </div>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card">
+            <div class="case-card__meta">
+              <span>Boutique Urban &middot; 58 Keys</span>
+              <span class="mono-tag">Seattle, WA</span>
+            </div>
+            <h3>The Mercer Courtyard</h3>
+            <blockquote>
+              “Eliminating our 11 PM–7 AM front-desk coverage gap without sacrificing hospitality
+              seemed impossible until Vespera. Guests love keyless check-in and 45-second WhatsApp
+              concierge replies.”
+            </blockquote>
+            <div class="case-card__stats">
+              <div><strong>$118k</strong><span>Annual labor &amp; energy saved</span></div>
+              <div><strong>4.92 &starf;</strong><span>Post-stay review score</span></div>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-card__meta">
+              <span>Coastal Resort &middot; 240 Keys</span>
+              <span class="mono-tag">Santa Barbara, CA</span>
+            </div>
+            <h3>Solstice Oceanfront Resort</h3>
+            <blockquote>
+              “Automated housekeeping routing cut room turn-time by 19 minutes on peak Sundays, and
+              contextual late-checkout offers added $14,800/month in pure margin.”
+            </blockquote>
+            <div class="case-card__stats">
+              <div><strong>+19 min</strong><span>Faster Sunday turnovers</span></div>
+              <div><strong>$177k</strong><span>Annual upsell revenue</span></div>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-card__meta">
+              <span>Heritage Collection &middot; 410 Keys</span>
+              <span class="mono-tag">Kyoto &amp; Osaka</span>
+            </div>
+            <h3>Kurokawa Heritage Suites</h3>
+            <blockquote>
+              “Vespera’s 18-language hybrid concierge desk bridges our international guests and local
+              operations seamlessly—while occupancy HVAC setback trimmed energy bills by 26%.”
+            </blockquote>
+            <div class="case-card__stats">
+              <div><strong>-26%</strong><span>Seasonal kWh usage</span></div>
+              <div><strong>99.1%</strong><span>Concierge SLA met</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inline Audit CTA Banner -->
+    <section class="section" id="audit">
+      <div class="container">
+        <div class="audit-banner">
+          <div class="audit-banner__copy">
+            <span class="eyebrow">Complimentary Property Assessment</span>
+            <h2>Ready to automate rooms and elevate guest service?</h2>
+            <p>
+              Get a tailored 14-day implementation blueprint, PMS compatibility check, and custom
+              ROI model for your hotel or portfolio—delivered within 24 hours.
+            </p>
+          </div>
+          <div class="audit-banner__actions">
+            <button type="button" class="btn btn--primary btn--lg" data-open-audit>
+              Request Property Audit
+            </button>
+            <span class="audit-banner__note">No long-term lock-in &middot; Pilot single property or full group</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="brand brand--light">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="1.5" />
+              <path d="M9.5 11L16 21.5L22.5 11" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="16" cy="9" r="1.5" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand__text">
+            <strong>VESPERA</strong>
+            <small>Hospitality OS</small>
+          </span>
+        </div>
+        <p>
+          Intelligent room automation and 24/7 managed guest services engineered for modern
+          independent hotels, resorts, and hospitality groups.
+        </p>
+      </div>
+
+      <div>
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#pillars">Room Automation</a></li>
+          <li><a href="#pillars">Managed Concierge</a></li>
+          <li><a href="#simulator">Operations Simulator</a></li>
+          <li><a href="#services">Service Catalog</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Deployment</h4>
+        <ul>
+          <li><a href="#calculator">ROI Calculator</a></li>
+          <li><a href="#rollout">14-Day Rollout</a></li>
+          <li><a href="#cases">Case Studies</a></li>
+          <li><a href="#audit" data-open-audit>Book Property Audit</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Hospitality Desk</h4>
+        <ul>
+          <li>concierge@vesperahospitality.io</li>
+          <li>SOC 2 Type II &amp; PCI-DSS L1</li>
+          <li>24/7 Partner NOC &amp; Dispatch</li>
+          <li>San Francisco &middot; London &middot; Singapore</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>&copy; 2026 Vespera Hospitality Systems. All rights reserved.</span>
+      <span>Built for seamless guest experiences.</span>
+    </div>
+  </footer>
+
+  <!-- Property Audit & Proposal Modal -->
+  <div class="modal-backdrop" id="auditModal" hidden aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="auditModalTitle">
+      <div class="modal__head">
+        <div>
+          <span class="mono-tag">PROPERTY AUDIT &amp; PROPOSAL</span>
+          <h2 id="auditModalTitle">Request Your Custom Hotel Automation Blueprint</h2>
+        </div>
+        <button type="button" class="modal__close" id="closeAuditModal" aria-label="Close modal">
+          &times;
+        </button>
+      </div>
+
+      <form class="modal__form" id="auditForm">
+        <div class="modal__summary-pill" id="modalEstimateSummary">
+          Pre-loaded from your calculator: <strong>120 rooms</strong> &middot; Est.
+          <strong>$294,800/yr</strong> impact
+        </div>
+
+        <div class="form-grid">
+          <label class="field">
+            <span>Hotel / Group Name *</span>
+            <input type="text" name="hotelName" id="auditHotelName" placeholder="e.g., The Grand Harbor Hotel" required />
+          </label>
+          <label class="field">
+            <span>Your Name &amp; Role *</span>
+            <input type="text" name="contactName" id="auditContactName" placeholder="e.g., Elena Vance, General Manager" required />
+          </label>
+          <label class="field">
+            <span>Work Email *</span>
+            <input type="email" name="email" id="auditEmail" placeholder="elena@grandharbor.com" required />
+          </label>
+          <label class="field">
+            <span>Current PMS</span>
+            <select name="pms" id="auditPms">
+              <option value="Oracle Opera / Opera Cloud">Oracle Opera / Opera Cloud</option>
+              <option value="Mews PMS">Mews PMS</option>
+              <option value="Cloudbeds">Cloudbeds</option>
+              <option value="Protel / Stayntouch">Protel / Stayntouch</option>
+              <option value="Other / Evaluating">Other / Evaluating</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Number of Rooms</span>
+            <input type="number" name="rooms" id="auditRooms" min="10" max="5000" value="120" required />
+          </label>
+          <label class="field">
+            <span>Primary Priority</span>
+            <select name="priority" id="auditPriority">
+              <option value="Full Automation + 24/7 Managed Concierge">Full Automation + 24/7 Concierge</option>
+              <option value="Keyless Check-In &amp; Smart HVAC">Keyless Check-In &amp; Smart HVAC</option>
+              <option value="Housekeeping &amp; Vendor Dispatch">Housekeeping &amp; Vendor Dispatch</option>
+              <option value="Overnight Front Desk Coverage">Overnight Front Desk Coverage</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Property Notes (Optional)</span>
+          <textarea
+            name="notes"
+            id="auditNotes"
+            rows="3"
+            placeholder="Share lock hardware, seasonal occupancy spikes, or service goals..."
+          ></textarea>
+        </label>
+
+        <div class="modal__actions">
+          <button type="button" class="btn btn--ghost" id="cancelAuditModal">Cancel</button>
+          <button type="submit" class="btn btn--primary">Generate Blueprint Request</button>
+        </div>
+      </form>
+
+      <div class="modal__confirmation" id="auditConfirmation" hidden>
+        <div class="confirmation-badge">Audit Request Confirmed</div>
+        <h3>Your Property Blueprint Is Queued</h3>
+        <p id="confirmationCopy"></p>
+        <pre class="confirmation-brief" id="confirmationBrief"></pre>
+        <div class="modal__actions">
+          <button type="button" class="btn btn--outline" id="copyBriefBtn">Copy Brief Summary</button>
+          <button type="button" class="btn btn--primary" id="doneAuditModal">Back to Site</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
